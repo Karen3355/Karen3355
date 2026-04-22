@@ -1,5 +1,5 @@
 # 💫 About Me:
-Aspiring Machine Learning Engineer currently learning Python and object-oriented programming. Experienced in building small projects, including automation with problem-solving applications. Continuously developing skills in programming and aiming to transition into machine learning, data analysis, and AI development.
+Aspiring Machine Learning Engineer. Experienced in building small projects, including automation with problem-solving applications. Continuously developing skills in programming and aiming to transition into machine learning, data analysis, and AI development.
 
 
 ## 🌐 Socials:
